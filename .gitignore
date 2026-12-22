@@ -1,0 +1,5 @@
+# yaml-lint (ines-m-thomas) local ignores
+target/
+coverage/
+*.log
+*.bak
